@@ -1,0 +1,134 @@
+[
+  {
+    "id": "aiml-engineer",
+    "title": "AI / Machine Learning Engineer",
+    "category": "Technology & Emerging Tech",
+    "duration": "6 - 12 Months",
+    "average_salary": "₹8 LPA - ₹25 LPA",
+    "overview": "Build intelligent systems, predictive models, deep learning architectures, and generative AI applications.",
+    "milestones": [
+      {
+        "phase": "Phase 1: Foundation (Weeks 1-6)",
+        "skills": ["Python Programming", "Linear Algebra & Calculus", "Probability & Statistics", "NumPy", "Pandas", "Matplotlib & Seaborn"],
+        "projects": ["Exploratory Data Analysis on Indian Crop Yield Dataset", "Statistical Hypothesis Testing on Housing Data"],
+        "free_resources": ["Python for Everybody (Coursera)", "Khan Academy Linear Algebra", "StatQuest with Josh Starmer"]
+      },
+      {
+        "phase": "Phase 2: Core Machine Learning (Weeks 7-14)",
+        "skills": ["Scikit-Learn", "Regression", "Classification", "Decision Trees & Random Forests", "XGBoost", "Model Evaluation & Cross-Validation"],
+        "projects": ["Crop Disease Predictor using Tabular Features", "Credit Card Fraud Detection Engine", "Customer Churn Model"],
+        "free_resources": ["Andrew Ng Machine Learning Specialization", "Kaggle Learn ML Modules"]
+      },
+      {
+        "phase": "Phase 3: Deep Learning & Computer Vision (Weeks 15-22)",
+        "skills": ["PyTorch / TensorFlow", "Neural Networks", "CNNs", "Transfer Learning", "Image Classification", "Object Detection (YOLO)"],
+        "projects": ["Plant Leaf Disease Classifier from Photos", "Satellite Imagery Field Boundary Detection"],
+        "free_resources": ["Fast.ai Practical Deep Learning for Coders", "CS231n Stanford"]
+      },
+      {
+        "phase": "Phase 4: LLMs, Generative AI & RAG (Weeks 23-30)",
+        "skills": ["LangChain", "Llama 3 / OpenAI APIs", "FAISS / ChromaDB Vector Stores", "RAG Pipeline Engineering", "HuggingFace Transformers", "Prompt Engineering"],
+        "projects": ["Multilingual Agri/Student RAG Chatbot (like Sahayak AI!)", "Document Summarizer with Citations"],
+        "free_resources": ["DeepLearning.AI Short Courses", "LangChain Official Docs & Cookbook"]
+      }
+    ],
+    "interview_topics": ["Overfitting vs Underfitting & Regularization", "Gradient Descent & Optimizers (Adam, SGD)", "Transformer Architecture & Self-Attention", "RAG Chunking & Retrieval Evaluation", "Precision, Recall, F1, ROC-AUC"],
+    "tags": ["AI", "Machine Learning", "Python", "Deep Learning", "Generative AI", "High Demand"]
+  },
+  {
+    "id": "fullstack-web-developer",
+    "title": "Full Stack Web Developer (React + Node / Python)",
+    "category": "Software Engineering",
+    "duration": "4 - 8 Months",
+    "average_salary": "₹6 LPA - ₹18 LPA",
+    "overview": "Master end-to-end web application development from interactive frontend UIs to scalable backend APIs and databases.",
+    "milestones": [
+      {
+        "phase": "Phase 1: Frontend Fundamentals (Weeks 1-6)",
+        "skills": ["HTML5 Semantic Elements", "Modern CSS3 (Flexbox, Grid, Custom Properties)", "JavaScript ES6+ (Async/Await, Closures, DOM)", "Git & GitHub Workflow"],
+        "projects": ["Responsive Landing Page with Dark/Light Mode", "Interactive Task & Habit Tracker with LocalStorage"],
+        "free_resources": ["The Odin Project", "MDN Web Docs", "freeCodeCamp Responsive Web Design"]
+      },
+      {
+        "phase": "Phase 2: Modern Frontend Frameworks (Weeks 7-12)",
+        "skills": ["React.js", "Hooks (useState, useEffect, useContext)", "Vite / Next.js", "Tailwind CSS", "State Management", "REST API Integration"],
+        "projects": ["E-Commerce Marketplace with Cart & Filters", "Live Weather & Disaster Alert Dashboard"],
+        "free_resources": ["Full Stack Open (University of Helsinki)", "React Docs Beta (react.dev)"]
+      },
+      {
+        "phase": "Phase 3: Backend & Database (Weeks 13-18)",
+        "skills": ["Node.js / Express or Python FastAPI", "RESTful Architecture", "PostgreSQL / MongoDB", "JWT Authentication", "File Uploads & Cloud Storage"],
+        "projects": ["Multi-User Blog with Authentication & Role-Based Access", "Real-Time Chat Application with WebSockets"],
+        "free_resources": ["FastAPI Official Tutorial", "PostgreSQL Tutorial (postgresqltutorial.com)"]
+      },
+      {
+        "phase": "Phase 4: Deployment & DevOps Basics (Weeks 19-24)",
+        "skills": ["Docker Containerization", "CI/CD GitHub Actions", "Vercel / Render / AWS EC2", "API Security & CORS", "Performance Optimization"],
+        "projects": ["Production Deployed SaaS Application with Stripe / Razorpay Payment Integration"],
+        "free_resources": ["Docker for Beginners (freeCodeCamp)", "AWS Free Tier Hands-on"]
+      }
+    ],
+    "interview_topics": ["DOM vs Virtual DOM", "Event Loop & Asynchronous JavaScript", "SQL Indexing & Normalization", "JWT vs Session Authentication", "REST API Status Codes & Best Practices"],
+    "tags": ["React", "FastAPI", "Node.js", "FullStack", "Web Development"]
+  },
+  {
+    "id": "agritech-specialist",
+    "title": "Agri-Tech Specialist & Smart Farming Consultant",
+    "category": "Agriculture & Rural Tech",
+    "duration": "4 - 8 Months",
+    "average_salary": "₹5 LPA - ₹15 LPA",
+    "overview": "Bridge modern technology with agriculture: IoT sensors, drone surveillance, precision farming, crop health monitoring, and agricultural supply chain software.",
+    "milestones": [
+      {
+        "phase": "Phase 1: Agronomy & Soil Basics (Weeks 1-4)",
+        "skills": ["Soil Health & Nutrient Management", "Crop Phenology & Kharif/Rabi cycles", "Irrigation Methods (Drip/Sprinkler)", "Common Crop Diseases & Pest Cycles"],
+        "projects": ["Crop Calendar & Weather Impact Report for Major Indian Cereals & Pulses"],
+        "free_resources": ["ICAR e-Courses", "TNAU Agritech Portal"]
+      },
+      {
+        "phase": "Phase 2: IoT Sensors & Drone Technology (Weeks 5-10)",
+        "skills": ["Soil Moisture & pH Sensors", "Arduino & Raspberry Pi Basics", "Agricultural Drone Operations (DGCA Regulations)", "Multispectral & NDVI Imaging"],
+        "projects": ["Automated Smart Irrigation Controller using Soil Moisture Sensors", "Field NDVI Health Mapping from Drone/Satellite Data"],
+        "free_resources": ["DGCA Drone Regulations Portal", "Agri-IoT tutorials on YouTube"]
+      },
+      {
+        "phase": "Phase 3: Digital Agriculture & FPO Management (Weeks 11-16)",
+        "skills": ["e-NAM Marketplace Integration", "Farmer Producer Organization (FPO) Operations", "Supply Chain Traceability", "Govt Agri Scheme Portals"],
+        "projects": ["Farm-to-Consumer Traceability System Prototype", "FPO Inventory & Member Management System"],
+        "free_resources": ["NABARD FPO Manuals", "e-NAM Portal Training Guides"]
+      }
+    ],
+    "interview_topics": ["NDVI calculation & plant vigor interpretation", "Components of Drip Irrigation automation", "Government schemes supporting Agri-Startups (RKVY-RAFTAAR)", "Supply chain cold storage bottlenecks"],
+    "tags": ["Agri-Tech", "Smart Farming", "IoT", "Drones", "FPO", "Rural Innovation"]
+  },
+  {
+    "id": "data-analyst",
+    "title": "Data Analyst & Business Intelligence",
+    "category": "Data & Analytics",
+    "duration": "3 - 6 Months",
+    "average_salary": "₹5 LPA - ₹14 LPA",
+    "overview": "Transform raw numbers into actionable business insights through SQL, Excel, Python data manipulation, and interactive Power BI / Tableau dashboards.",
+    "milestones": [
+      {
+        "phase": "Phase 1: Advanced Excel & SQL (Weeks 1-6)",
+        "skills": ["VLOOKUP/XLOOKUP", "Pivot Tables & Slicers", "Complex SQL Queries (Joins, CTEs, Window Functions)", "Database Schema Design"],
+        "projects": ["Sales Performance & Profitability Dashboard in Excel", "Customer Cohort & Retention Analysis in SQL"],
+        "free_resources": ["Mode Analytics SQL Tutorial", "Chandoo Excel Masterclass"]
+      },
+      {
+        "phase": "Phase 2: Python for Data Analysis (Weeks 7-12)",
+        "skills": ["Pandas DataFrames", "Data Cleaning & Imputation", "NumPy", "Data Visualization (Seaborn, Plotly)"],
+        "projects": ["Government Scheme Beneficiary Analysis from Public Datasets", "Retail Store Inventory Optimization"],
+        "free_resources": ["Kaggle Data Cleaning Course", "Pandas Official Documentation"]
+      },
+      {
+        "phase": "Phase 3: BI Dashboards & Storytelling (Weeks 13-18)",
+        "skills": ["Power BI / Tableau", "DAX Formulas", "Data Modeling", "Executive Storytelling & Presentation"],
+        "projects": ["End-to-End Executive Dashboard with Interactive Filtering & KPI Tracking"],
+        "free_resources": ["Microsoft Learn Power BI Data Analyst Path", "Tableau Public Gallery"]
+      }
+    ],
+    "interview_topics": ["SQL Window Functions (ROW_NUMBER, RANK, DENSE_RANK)", "Handling Missing Values (Mean, Median vs KNN Imputation)", "Inner vs Left vs Outer vs Cross Joins", "Building KPI Dashboards with actionable metrics"],
+    "tags": ["SQL", "Power BI", "Excel", "Python", "Data Analysis", "High Demand"]
+  }
+]

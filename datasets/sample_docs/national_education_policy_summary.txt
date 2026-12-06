@@ -1,0 +1,24 @@
+# National Education Policy (NEP) - Comprehensive Educational Reform Summary
+
+## 1. Vision of the Policy
+The National Education Policy envisions an education system rooted in Indian ethos that contributes directly to transforming India sustainably into an equitable and vibrant knowledge society, by providing high-quality education to all, and thereby making India a global knowledge superpower.
+
+## 2. Key Highlights for School Education
+- **5+3+3+4 Curricular Structure**: Replacing the 10+2 system with Foundational Stage (5 years, ages 3-8), Preparatory Stage (3 years, ages 8-11), Middle Stage (3 years, ages 11-14), and Secondary Stage (4 years, ages 14-18).
+- **Mother Tongue / Regional Language**: Medium of instruction until at least Grade 5, and preferably till Grade 8, will be the home language/mother tongue/local language.
+- **Holistic Progress Card (HPC)**: 360-degree holistic report card assessing cognitive, affective, and psychomotor domains alongside peer and self-evaluations.
+- **Vocational Integration**: Experiential learning including vocational crafts (carpentry, electric work, gardening, pottery) starting from Grade 6 with a 10-day bagless period.
+- **PARAKH**: Setting up of a national assessment center (Performance Assessment, Review, and Analysis of Knowledge for Holistic Development).
+
+## 3. Higher Education & Research Reforms
+- **Holistic Undergraduate Degrees**: 3 or 4-year undergraduate programs with multiple entry and exit options (Certificate after 1 year, Diploma after 2 years, Bachelor's Degree after 3 years, Bachelor's with Research after 4 years).
+- **Academic Bank of Credits (ABC)**: Digitally stores academic credits earned from recognized Higher Education Institutions (HEIs) so degrees can be awarded taking into account credits earned.
+- **National Research Foundation (NRF)**: Seed, grow, and facilitate research across universities and colleges, particularly funding peer-reviewed projects in science, technology, social sciences, and arts.
+- **Higher Education Commission of India (HECI)**: Single overarching umbrella body for entire higher education (excluding medical and legal education).
+- **Multidisciplinary Education and Research Universities (MERUs)**: Set up at par with IITs and IIMs to achieve global standards in quality education.
+
+## 4. Digital and Multilingual Education
+- National Educational Technology Forum (NETF) for autonomous discussion on technology usage.
+- Digital infrastructure development with high-speed internet in rural schools and colleges.
+- AI-driven adaptive learning platforms and vernacular educational content repositories.
+- Integration of Indian Knowledge Systems (IKS) across tribal, indigenous, and traditional wisdom streams.

@@ -1,0 +1,21 @@
+State,District,Crop,Season,Area_Hectares,Production_Tonnes,Yield_Kg_Per_Hectare,Rainfall_mm,Fertilizer_Usage_Kg_Per_Ha
+Maharashtra,Pune,Sugarcane,Annual,45200,4294000,95000,850,220
+Maharashtra,Nashik,Grape,Annual,28400,624800,22000,680,180
+Maharashtra,Nagpur,Orange,Kharif,31000,279000,9000,1050,140
+Maharashtra,Kolhapur,Sugarcane,Annual,62000,6510000,105000,1400,260
+Maharashtra,Aurangabad,Cotton,Kharif,54000,97200,1800,720,110
+Uttar Pradesh,Varanasi,Wheat,Rabi,38000,136800,3600,920,160
+Uttar Pradesh,Meerut,Sugarcane,Annual,58000,5220000,90000,880,240
+Uttar Pradesh,Bareilly,Paddy,Kharif,42000,147000,3500,1100,150
+Punjab,Ludhiana,Wheat,Rabi,65000,338000,5200,650,210
+Punjab,Bathinda,Cotton,Kharif,48000,124800,2600,520,190
+Madhya Pradesh,Indore,Soybean,Kharif,72000,129600,1800,960,115
+Madhya Pradesh,Bhopal,Wheat,Rabi,51000,204000,4000,1020,145
+Karnataka,Belagavi,Sugarcane,Annual,41000,3485000,85000,900,200
+Karnataka,Dharwad,Maize,Kharif,36000,162000,4500,780,130
+Gujarat,Rajkot,Groundnut,Kharif,82000,196800,2400,610,125
+Gujarat,Surat,Sugarcane,Annual,32000,2880000,90000,1200,230
+Tamil Nadu,Thanjavur,Paddy,Kharif,68000,306000,4500,1150,175
+Andhra Pradesh,Guntur,Chilli,Rabi,29000,116000,4000,850,195
+Rajasthan,Jaipur,Mustard,Rabi,47000,89300,1900,480,95
+Haryana,Karnal,Basmati Rice,Kharif,44000,176000,4000,750,185

@@ -1,0 +1,249 @@
+[
+  {
+    "id": "pm-kisan-samman-nidhi",
+    "name": "PM Kisan Samman Nidhi Yojana (पीएम किसान सम्मान निधि)",
+    "category": "Direct Income Support",
+    "ministry": "Ministry of Agriculture and Farmers Welfare, Govt of India",
+    "benefit": "₹6,000 per year directly transferred to bank account in 3 equal installments of ₹2,000 every 4 months (April-July, Aug-Nov, Dec-March).",
+    "target_beneficiaries": "Small and Marginal Farmers with cultivable landholding",
+    "eligibility": {
+      "min_land_acres": 0.01,
+      "max_land_acres": 1000,
+      "farmer_type": ["Small Farmer", "Marginal Farmer", "Large Farmer"],
+      "institutional_landholder": false,
+      "income_tax_payer": false,
+      "govt_pensioner_above_10k": false,
+      "state_eligibility": "All India"
+    },
+    "documents_required": [
+      "Aadhaar Card (Mandatory & linked with mobile number)",
+      "Land Ownership Documents (Khasra / Khatauni / 7/12 extract)",
+      "Bank Account details (with active DBT / NPCI seeding)",
+      "e-KYC verification (via OTP or Biometric CSC)"
+    ],
+    "application_steps": [
+      "Step 1: Visit the official PM-KISAN portal (https://pmkisan.gov.in) or visit your nearest CSC / Krishi Kendra.",
+      "Step 2: Click on 'New Farmer Registration' under Farmers Corner.",
+      "Step 3: Select Rural / Urban farmer and enter your Aadhaar number, mobile number, and select your State.",
+      "Step 4: Enter land details (survey number, khasra number, area in hectare/acres).",
+      "Step 5: Upload your land records document and submit. Complete your biometric or OTP e-KYC."
+    ],
+    "portal_url": "https://pmkisan.gov.in",
+    "helpline": "155261 / 011-24300606",
+    "tags": ["Income Support", "Direct Cash", "All States", "DBT", "Central Scheme"]
+  },
+  {
+    "id": "pm-fasal-bima-yojana",
+    "name": "Pradhan Mantri Fasal Bima Yojana (PMFBY - फसल बीमा)",
+    "category": "Crop Insurance",
+    "ministry": "Ministry of Agriculture and Farmers Welfare, Govt of India",
+    "benefit": "Comprehensive risk insurance covering yield losses due to drought, flood, pests, storms, post-harvest losses, and localized calamities. Farmer pays only 2% premium for Kharif, 1.5% for Rabi, and 5% for commercial/horticultural crops.",
+    "target_beneficiaries": "All farmers including loanee and non-loanee, sharecroppers, and tenant farmers growing notified crops in notified areas.",
+    "eligibility": {
+      "min_land_acres": 0.1,
+      "max_land_acres": 500,
+      "farmer_type": ["Small Farmer", "Marginal Farmer", "Tenant Farmer", "Sharecropper", "Commercial Farmer"],
+      "crops_covered": ["Paddy", "Wheat", "Cotton", "Soybean", "Maize", "Groundnut", "Sugarcane", "Mustard", "Pulses", "Fruits & Vegetables"],
+      "state_eligibility": "Participating States across India"
+    },
+    "documents_required": [
+      "Aadhaar Card / Government ID proof",
+      "Land Record (7/12, RoR, Khasra, or Tenancy Agreement for tenant farmers)",
+      "Sowing Certificate / Declaration of Sown Crop from Patwari / Village Officer",
+      "Cancelled Cheque / Bank Passbook Copy"
+    ],
+    "application_steps": [
+      "Step 1: Visit PMFBY portal (https://pmfby.gov.in) or your bank / CSC center before the seasonal cut-off date (July 31 for Kharif, Dec 31 for Rabi).",
+      "Step 2: Select 'Farmer Application' and login/register with mobile & Aadhaar.",
+      "Step 3: Enter crop type, land area, survey number, and sowing date.",
+      "Step 4: Upload sowing certificate and land ownership doc.",
+      "Step 5: Pay the nominal farmer share premium (1.5% - 2%) online or at CSC and save the policy receipt.",
+      "Step 6: In case of crop loss, report within 72 hours via Crop Insurance App or helpline 14447."
+    ],
+    "portal_url": "https://pmfby.gov.in",
+    "helpline": "14447 (National Crop Insurance Helpline)",
+    "tags": ["Insurance", "Drought Relief", "Flood Relief", "Kharif", "Rabi", "Low Premium"]
+  },
+  {
+    "id": "kisan-credit-card-kcc",
+    "name": "Kisan Credit Card (KCC - किसान क्रेडिट कार्ड)",
+    "category": "Agricultural Credit & Loans",
+    "ministry": "Ministry of Finance & Ministry of Agriculture",
+    "benefit": "Concessional institutional credit up to ₹3,00,000 at a subsidized interest rate of 4% per annum (7% standard rate with 3% prompt repayment incentive). Covers crop cultivation, post-harvest expenses, farm asset maintenance, and dairy/fisheries.",
+    "target_beneficiaries": "Individual/joint borrowers, owner cultivators, tenant farmers, oral lessees, sharecroppers, and SHGs.",
+    "eligibility": {
+      "min_land_acres": 0.01,
+      "max_land_acres": 500,
+      "age_limit": "18 to 75 years",
+      "farmer_type": ["All Farmers", "Dairy Farmers", "Fishermen", "Tenant Farmers"],
+      "state_eligibility": "All India"
+    },
+    "documents_required": [
+      "Application Form duly filled",
+      "Identity & Address Proof (Aadhaar, Voter ID, PAN)",
+      "Land Record copy with crop details attested by Revenue Authority",
+      "Two Passport-sized photographs",
+      "No Objection Certificate (NOC) if required by lending bank"
+    ],
+    "application_steps": [
+      "Step 1: Download one-page KCC application form from bank portal or https://pmkisan.gov.in.",
+      "Step 2: Fill basic details, crop sown, land survey number, and existing loan details.",
+      "Step 3: Attach copy of Aadhaar and updated land record (Khatauni / 7/12).",
+      "Step 4: Submit at your nearest Commercial Bank, RRB, or Cooperative Bank branch.",
+      "Step 5: Bank sanctions and issues card within 14 days with zero processing fee for loans up to ₹1.60 Lakh without collateral."
+    ],
+    "portal_url": "https://myscheme.gov.in/schemes/kcc",
+    "helpline": "1800-180-1551 (Kisan Call Centre)",
+    "tags": ["Low Interest Loan", "Credit Card", "Subsidy", "Dairy", "Animal Husbandry", "Fertilizer Purchase"]
+  },
+  {
+    "id": "pm-kusum-solar-pump",
+    "name": "PM-KUSUM Scheme (Solar Agricultural Pumps & Solar Power)",
+    "category": "Solar & Irrigation",
+    "ministry": "Ministry of New and Renewable Energy (MNRE), Govt of India",
+    "benefit": "Up to 60% subsidy (30% Central + 30% State) for installing standalone off-grid solar agricultural pumps (3HP, 5HP, 7.5HP, 10HP) and solarizing existing grid-connected agriculture pumps. Farmer contributes only 10-40% or takes bank loan.",
+    "target_beneficiaries": "Individual farmers, groups of farmers, cooperatives, Panchayats, FPOs, and Water User Associations.",
+    "eligibility": {
+      "min_land_acres": 0.5,
+      "max_land_acres": 100,
+      "water_source": "Must have an existing dug well, borewell, or surface water source on farm",
+      "state_eligibility": "All States"
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Land Ownership Documents (7/12, Khatoni, Jamabandi)",
+      "Bank Account details",
+      "Electricity Connection Details (for Component C - grid solarization) or No Power Declaration (Component B)",
+      "Passport size photo"
+    ],
+    "application_steps": [
+      "Step 1: Visit state renewable energy agency portal (e.g. MahaUrja in Maharashtra, UPNEDA in UP, RRECL in Rajasthan) or MNRE portal (https://pmkusum.mnre.gov.in).",
+      "Step 2: Fill registration form with farm location, pump capacity required (HP), and water depth.",
+      "Step 3: Upload land records and bank verification.",
+      "Step 4: Pay farmer's contribution (10-20% upfront) after vendor selection.",
+      "Step 5: Approved solar vendor installs solar panels and DC pump with 5-year comprehensive warranty."
+    ],
+    "portal_url": "https://pmkusum.mnre.gov.in",
+    "helpline": "1800-180-3333 / 011-24360707",
+    "tags": ["Solar Pump", "Free Electricity", "Irrigation", "Green Energy", "Heavy Subsidy"]
+  },
+  {
+    "id": "pmksy-per-drop-more-crop",
+    "name": "Per Drop More Crop - PMKSY (Micro Irrigation / Drip & Sprinkler)",
+    "category": "Irrigation & Water Conservation",
+    "ministry": "Department of Agriculture and Farmers Welfare",
+    "benefit": "Financial subsidy of 55% for Small & Marginal farmers and 45% for Other farmers for installation of Drip and Sprinkler irrigation systems, saving up to 50% water and increasing crop yield by 30-40%.",
+    "target_beneficiaries": "All categories of farmers with cultivable land and guaranteed water source.",
+    "eligibility": {
+      "min_land_acres": 0.25,
+      "max_land_acres": 12.5,
+      "farmer_type": ["Small Farmer", "Marginal Farmer", "Large Farmer"],
+      "state_eligibility": "All India"
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Land Record (Khasra/Khatauni/7/12) showing title and area",
+      "Water Source availability certificate / electric bill",
+      "Soil/Water test report (if required by state)",
+      "Bank Passbook copy"
+    ],
+    "application_steps": [
+      "Step 1: Register on state horticulture/agriculture portal (e.g., MahaDBT, UP Agriculture, HORTNET).",
+      "Step 2: Select 'Micro Irrigation - Drip / Sprinkler' component.",
+      "Step 3: Select empanelled micro-irrigation manufacturer/vendor.",
+      "Step 4: Field verification by Taluka Agriculture Officer / Horticulture Inspector.",
+      "Step 5: Vendor installs equipment; subsidy is transferred directly to bank or vendor after joint inspection."
+    ],
+    "portal_url": "https://pmksy.gov.in",
+    "helpline": "1800-180-1551",
+    "tags": ["Drip Irrigation", "Sprinkler", "Water Saving", "Higher Yield", "Subsidy"]
+  },
+  {
+    "id": "soil-health-card-scheme",
+    "name": "Soil Health Card Scheme (मृदा स्वास्थ्य कार्ड)",
+    "category": "Soil Testing & Nutrients",
+    "ministry": "Ministry of Agriculture and Farmers Welfare",
+    "benefit": "Free physical and chemical testing of soil samples (12 parameters including N, P, K, S, Zinc, Fe, Cu, Mn, Bo, pH, EC, OC) and customized advisory report recommending precise fertilizer and manure dosage every 2 years.",
+    "target_beneficiaries": "All farmers across India.",
+    "eligibility": {
+      "min_land_acres": 0.01,
+      "max_land_acres": 500,
+      "state_eligibility": "All India"
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Land details (Survey No / Khasra No)",
+      "Mobile number"
+    ],
+    "application_steps": [
+      "Step 1: Contact village Gram Sevak, Agriculture Assistant, or Soil Testing Lab.",
+      "Step 2: Soil sample is collected in grid format from your field (depth of 15 cm).",
+      "Step 3: Soil sample is tested at registered District / Block Soil Testing Laboratory.",
+      "Step 4: Collect printed Soil Health Card with crop-wise nutrient dosage advice or download from https://soilhealth.dac.gov.in."
+    ],
+    "portal_url": "https://soilhealth.dac.gov.in",
+    "helpline": "1800-180-1551",
+    "tags": ["Free Soil Test", "Fertilizer Advisory", "Cost Reduction", "Soil Quality"]
+  },
+  {
+    "id": "smam-agri-mechanization",
+    "name": "Sub-Mission on Agricultural Mechanization (SMAM - कृषि यंत्रीकरण)",
+    "category": "Farm Machinery & Equipment",
+    "ministry": "Ministry of Agriculture and Farmers Welfare",
+    "benefit": "Subsidy of 40% to 50% on purchase of agricultural equipment including Tractors, Power Tillers, Rotavators, Harvesters, Drone Sprayers, Laser Land Levellers, and establishing Custom Hiring Centres (up to 80% subsidy).",
+    "target_beneficiaries": "Small, marginal, SC/ST, and women farmers given preference.",
+    "eligibility": {
+      "min_land_acres": 0.5,
+      "max_land_acres": 500,
+      "farmer_type": ["All Farmers", "Custom Hiring Entrepreneurs", "FPOs"],
+      "state_eligibility": "All India"
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Caste Certificate (for SC/ST extra subsidy)",
+      "Land Records (7/12, Khasra)",
+      "Bank Passbook copy",
+      "Quotation / Proforma Invoice from authorized implement dealer"
+    ],
+    "application_steps": [
+      "Step 1: Register on DBT in Agriculture Mechanization portal (https://agrimachinery.nic.in).",
+      "Step 2: Select agricultural implement (e.g. Rotavator, Tractor, Thresher) and authorized manufacturer/dealer.",
+      "Step 3: Upload required documents and submit application.",
+      "Step 4: Receive pre-sanction order from district agriculture officer.",
+      "Step 5: Purchase machinery, undergo physical verification & geotagging, and receive subsidy directly in bank account."
+    ],
+    "portal_url": "https://agrimachinery.nic.in",
+    "helpline": "011-23381012 / 1800-180-1551",
+    "tags": ["Tractor Subsidy", "Rotavator", "Drone", "Farm Machinery", "Custom Hiring"]
+  },
+  {
+    "id": "paramparagat-krishi-pkvy",
+    "name": "Paramparagat Krishi Vikas Yojana (PKVY - जैविक खेती)",
+    "category": "Organic Farming",
+    "ministry": "Department of Agriculture, Cooperation and Farmers Welfare",
+    "benefit": "Financial assistance of ₹50,000 per hectare for 3 years, of which ₹31,000/ha is given directly to the farmer for organic inputs (bio-fertilizers, bio-pesticides, vermicompost, botanical extracts, seeds) + free PGS-India organic certification.",
+    "target_beneficiaries": "Farmer groups forming clusters of 20 or more hectares.",
+    "eligibility": {
+      "min_land_acres": 0.5,
+      "max_land_acres": 25,
+      "cluster_size": "Min 20-50 farmers in a village group",
+      "state_eligibility": "All India"
+    },
+    "documents_required": [
+      "Aadhaar Card",
+      "Land records (Khasra, 7/12)",
+      "Bank Account details",
+      "Group/Cluster Formation Resolution"
+    ],
+    "application_steps": [
+      "Step 1: Form an organic farming group of 20+ farmers in your village or contact Block Agriculture Officer.",
+      "Step 2: Register group under PGS-India Organic portal (https://pgsindia-ncof.gov.in).",
+      "Step 3: Receive training and direct input subsidy in DBT installments.",
+      "Step 4: Implement organic practices without synthetic pesticides/chemical fertilizers.",
+      "Step 5: Obtain official organic certification and premium market access via Jaivik Kheti portal."
+    ],
+    "portal_url": "https://pgsindia-ncof.gov.in",
+    "helpline": "1800-180-1551",
+    "tags": ["Organic Farming", "Certification", "Vermicompost", "Chemical Free", "Direct Subsidy"]
+  }
+]
