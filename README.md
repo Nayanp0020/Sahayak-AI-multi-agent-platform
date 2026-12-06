@@ -7,7 +7,6 @@
 
 **Sahayak AI** is a specialized, multi-agent AI platform built for India's students, farmers, and rural communities. Rather than relying on a single, generic chatbot that frequently hallucinates public policies, Sahayak AI provides **4 domain-specialized AI assistants**, each equipped with verified databases, algorithmic calculators, and multilingual support (**English, हिन्दी, मराठी**).
 
-```
 ![Sahayak AI Dashboard](docs/screenshots/Screenshot%202026-12-06%20201909.png)
 
 ![Sahayak AI Agents](docs/screenshots/Screenshot%202026-12-06%20201924.png)
